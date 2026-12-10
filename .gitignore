@@ -14,3 +14,8 @@ venv/
 # Logs and generated output
 *.log
 out/
+
+# PyInstaller build output (the .exe goes in a release, not in git)
+build/
+dist/
+*.spec

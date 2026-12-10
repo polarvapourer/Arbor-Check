@@ -3,6 +3,7 @@
 # @Version: 1.0.0
 # This script tests the paper's claim: products give the same image scores as scaled inputs.
 
+import sys
 import numpy as np
 
 from arbor import arbor_matrix, factorise, positive_part, scaled_inputs, unit_columns
@@ -40,3 +41,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # When run as a double-clicked .exe, keep the window open so the results can be read.
+    if getattr(sys, "frozen", False):
+        input("Press Enter to close.")
