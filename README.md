@@ -26,6 +26,6 @@ One small network, one layer, one random seed for the network, and only the firs
 
 Johannes, B. and Dyballa, L. (2026). Discovering circuits by factorizing weight-activation products. arXiv. Available at: [Discovering circuits by factorizing weight-activation products Paper](https://arxiv.org/abs/2612.13196v1)
 
-## Licence
+## License
 
-MIT. See the `LICENSE` file.
+MIT. See the [`LICENSE`](https://github.com/polarvapourer/Arbor-Check?tab=MIT-1-ov-file#).
