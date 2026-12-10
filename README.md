@@ -2,6 +2,11 @@
 
 A small Python experiment that checks a claim from the paper "Discovering Circuits by Factorizing Weight-Activation Products" (Bertram and Dyballa, arXiv 2612.13196): for non-negative inputs, factorising the positive weight-times-input products gives the same image scores as factorising the inputs scaled by the size of their outgoing positive weights.
 
+## Releases
+
+- [Download Arbor-Check.exe (v1.0.0)](https://github.com/polarvapourer/Arbor-Check/releases/download/v1.0.0/Arbor-Check.exe)
+- [Latest release](https://github.com/polarvapourer/Arbor-Check/releases/latest)
+
 ## Setup
 
 1. Install Python 3.10 or newer and check it with `python --version`.
