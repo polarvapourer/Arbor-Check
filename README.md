@@ -27,7 +27,7 @@ With the same deterministic starting point the difference is 0.0000. With a rand
 
 One small network, one layer, one random seed for the network, and only the first layer. This is a learning exercise and not a reproduction of the paper's experiments.
 
-## Refrences
+## References
 
 Johannes, B. and Dyballa, L. (2026). Discovering circuits by factorizing weight-activation products. arXiv. Available at: [Discovering circuits by factorizing weight-activation products Paper](https://arxiv.org/abs/2612.13196v1)
 
